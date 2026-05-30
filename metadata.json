@@ -1,0 +1,6 @@
+{
+  "name": "Prime SMS",
+  "description": "A highly customizable premium SMS application with Samsung One UI aesthetics and advanced RCS / iMessage protocol bridges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
